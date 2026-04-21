@@ -25,7 +25,7 @@ The same question can produce very different LLM responses depending on how you 
 
 ```bash
 # Clone and enter the repo
-git clone https://github.com/karthik1421kr-bit/llm-experiments.git
+git clone https://github.com/YOUR_USERNAME/llm-experiments.git
 cd llm-experiments
 
 # Install dependencies
@@ -40,12 +40,13 @@ python prompt_comparison.py
 
 ## Example Output
 
-**Question:** "If I have 3 apples and give 2 to Bob who gives 1 back, then buy 5 more, how many do I have?"
+**Question:** "What is RAG?"
 
-- **Zero-Shot** answered "7 apples" directly
-- **Chain-of-Thought** showed the math: 3 - 2 + 1 + 5 = 7
-- **Structured** broke it down into DEFINITION / STEPS / ANSWER format
-
+- **Zero-Shot** This will give a direct answer .
+- **Few Shot**  This will give answer and further explanation related to the question
+- **Chain-of-Thought** This will give a detailed breakdown of how a llm gives the answer
+- **Expert Persona** This will roleplay as a person in the field related to the question and gives an expert answer
+- **Structured** This will give a structured answer which includes(definition, keypoints, remarks)
 See the `results/` folder for full comparisons across multiple test questions.
 
 ## Key Findings
